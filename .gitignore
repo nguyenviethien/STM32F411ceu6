@@ -1,0 +1,11 @@
+# STM32CubeIDE build artifacts
+Debug/
+Release/
+
+# Eclipse/IDE temp files
+.metadata/
+*.launch
+
+# OS/editor files
+Thumbs.db
+.DS_Store
